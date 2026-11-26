@@ -1,4 +1,4 @@
-# tier1-shop
+# Tier1 Shop
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -65,4 +65,118 @@
 <!-- API-EVANGELIST-PROVENANCE:END -->
 
 tier1-shop is a company surfaced via the API Evangelist harvest backlog (source: mcp-registry) and added to the network as a stub for full-pipeline profiling.
-- https://tier1.shop/
+
+**Areas:** SEO · PBN
+
+## Tier1 Shop on APIs.io
+
+Everything profiled for Tier1 Shop is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/tier1-shop/](https://apis.io/providers/tier1-shop/)** — or go straight to one of the APIs or properties below.
+
+### APIs (1)
+
+- [Tier1 Shop API](https://apis.io/apis/tier1-shop/tier1-shop-api/) — API for Tier1 Shop client operations
+
+### Published properties
+
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
+
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Tier1 Shop Agentic Access](https://apis.io/agentic-access/tier1-shop/tier1-shop-agentic-access/)
+
+#### JSON Schema (6)
+
+The data models the API reads and writes.
+
+- [CheckoutIntentCreated](https://apis.io/schemas/tier1-shop/tier1-shop-checkout-intent-created/)
+- [CheckoutIntentStatus](https://apis.io/schemas/tier1-shop/tier1-shop-checkout-intent-status/)
+- [Profile](https://apis.io/schemas/tier1-shop/tier1-shop-profile/)
+- [ReplacementAction](https://apis.io/schemas/tier1-shop/tier1-shop-replacement-action/)
+- [ReplacementOffer](https://apis.io/schemas/tier1-shop/tier1-shop-replacement-offer/)
+- [Tariffs](https://apis.io/schemas/tier1-shop/tier1-shop-tariffs/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Tier1 Shop Context](https://apis.io/jsonld/tier1-shop/tier1-shop-context/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [Tier1 Shop API Rules](https://apis.io/rules/tier1-shop/tier1-shop-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Tier1 Shop Authentication](https://apis.io/security/tier1-shop/tier1-shop-authentication/)
+- [Tier1 Shop Domain Security](https://apis.io/security/tier1-shop/tier1-shop-domain-security/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://tier1.shop/)
+- [Documentation](https://tier1.shop/mcp-api/)
+- [Terms of service](https://tier1.shop/dogovor-oferta/)
+- [Privacy policy](https://tier1.shop/politika-konfidentsialnosti/)
+
+## API Evangelist rating
+
+**Kin Score 38.2** — thin · rubric 0.28.0 · scored 2026-11-26
+
+| Facet | Score |
+|---|---|
+| Discoverability | 48.2 |
+| Contract quality | 57.7 |
+| Contract governance | 79.1 |
+| Operational transparency | 0.0 |
+| Developer ergonomics | 27.9 |
+| Access clarity | 17.0 |
+
+**Agent readiness 40.7** — agent-native
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | unknown |
+| Reversibility Documented | — |
+| MCP Server | documented (partial credit) |
+| Auth Clarity | bearer (partial credit) |
+| Idempotency | verified |
+| Error Semantics | verified |
+| OpenAPI Examples | — |
+| Rate Limit Signal | — |
+| Event Surface Described | — |
+| Agent Skills | unknown |
+| Well Known Catalog | — |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | — |
+| Protected Resource Metadata | — |
+| Dynamic Client Registration | — |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | mostly (partial credit) |
+| MCP Tool Quality | na |
+
+**Regulatory alignment 18.6** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/tier1-shop/](https://apis.io/providers/tier1-shop/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for Tier1 Shop: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/tier1-shop/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).
